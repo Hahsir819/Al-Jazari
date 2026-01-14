@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<!-- saved from url=(0056)file:///C:/Users/pc/OneDrive/Desktop/al-jazari.html#life -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al-Jazari — Father of Robotics &amp; Mechanical Engineering</title>
+<meta name="description" content="Discover Al-Jazari (1136–1206 CE), the medieval genius behind programmable machines, automata, and the crankshaft. Explore his life, inventions, and timeless legacy.">
+<meta name="keywords" content="Al-Jazari, robotics history, mechanical engineering, medieval inventions, Elephant Clock, crankshaft">
+<meta property="og:title" content="Al-Jazari — Master of Ingenious Machines">
+<meta property="og:description" content="The father of robotics and programmable automata. Dive into his revolutionary works.">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/7/76/Al-jazari_elephant_clock.png">
+<meta property="og:url" content="https://yourdomain.com/al-jazari">
+<link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/7/76/Al-jazari_elephant_clock.png" type="image/png">
+<link rel="manifest" href="file:///C:/manifest.json">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Al-Jazari",
+  "birthDate": "1136",
+  "deathDate": "1206",
+  "description": "Medieval engineer and inventor of automata and mechanical devices.",
+  "nationality": "Artuqid Dynasty"
+}
+</script>
+<style>
+:root {
+  --bg:       #05070a;
+  --bg-dark:  #020405;
+  --navy:     #001428;
+  --gold:     #d4af37;
+  --gold-dim: #8a6f1f;
+  --glass:    rgba(20, 25, 35, 0.45);
+  --muted:    #a0a8b5;
+  --text:     #e8e8f0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  position: relative;
+  line-height: 1.65;
+}
+
+/* Parallax Background Layers */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse at 15% 25%, rgba(212,175,55,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse at 85% 75%, rgba(0,20,40,0.25) 0%, transparent 70%);
+  z-index: -2;
+  pointer-events: none;
+  transform: translateZ(-1px) scale(1.1); /* Subtle parallax */
+  will-change: transform;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle 800px at var(--mouse-x, 50%) var(--mouse-y, 50%), 
+                              rgba(212,175,55,0.09), transparent 60%);
+  opacity: 0.7;
+  transition: all 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: -1;
+  pointer-events: none;
+  transform: translateZ(-0.5px); /* Parallax layer */
+}
+
+section {
+  padding: 160px 10vw;
+  position: relative;
+}
+
+.section-title {
+  font-size: clamp(3.2rem, 6.5vw, 5.8rem);
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin-bottom: 80px;
+  background: linear-gradient(90deg, var(--gold), #f0c674 60%, var(--gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 30px rgba(212,175,55,0.35));
+}
+
+p {
+  font-size: 1.18rem;
+  color: var(--muted);
+  max-width: 780px;
+}
+
+/* Navigation Menu */
+nav {
+  position: sticky;
+  top: 0;
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+  padding: 20px;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  border-bottom: 1px solid rgba(212,175,55,0.1);
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+/* Hero with Kinetic Typography & Background Image */
+header {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 8vw;
+  background-image: '0.png';
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(5,7,10,0.85); /* Dark overlay for readability */
+  z-index: -1;
+}
+
+header h1 {
+  font-size: clamp(5.5rem, 12vw, 11rem);
+  font-weight: 900;
+  letter-spacing: -3px;
+  background: linear-gradient(90deg, var(--gold), #f0c674, var(--gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 80px rgba(212,175,55,0.45);
+  animation: kinetic-glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes kinetic-glow {
+  from { text-shadow: 0 0 60px rgba(212,175,55,0.3); transform: scale(1); }
+  to { text-shadow: 0 0 100px rgba(212,175,55,0.5); transform: scale(1.02); }
+}
+
+header p {
+  font-size: 1.6rem;
+  margin: 50px auto;
+  max-width: 920px;
+  font-weight: 300;
+}
+
+.cta {
+  display: inline-block;
+  padding: 22px 70px;
+  border-radius: 100px;
+  background: linear-gradient(135deg, var(--gold), #b8860b);
+  color: #0a0e14;
+  font-size: 1.3rem;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 25px 70px rgba(212,175,55,0.35), inset 0 0 25px rgba(255,255,255,0.25);
+  transition: all 0.7s cubic-bezier(0.19,1,0.22,1);
+}
+
+.cta:hover {
+  transform: translateY(-12px) scale(1.06);
+  box-shadow: 0 45px 120px rgba(212,175,55,0.55);
+}
+
+/* Cards - Organic Flow */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 90px 60px; /* Organic spacing */
+}
+
+.card {
+  background: var(--glass);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(212,175,55,0.12);
+  border-radius: 32px;
+  padding: 55px;
+  box-shadow: 
+    0 40px 100px rgba(0,0,0,0.75),
+    inset 0 0 60px rgba(212,175,55,0.08);
+  transition: all 1.3s cubic-bezier(0.215, 0.61, 0.355, 1);
+  opacity: 0;
+  transform: translateY(90px) scale(0.96);
+  position: relative;
+  overflow: hidden;
+}
+
+.card.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.card:hover {
+  transform: translateY(-18px) scale(1.04);
+  box-shadow: 
+    0 70px 160px rgba(212,175,55,0.4),
+    inset 0 0 100px rgba(212,175,55,0.12);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 35px;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.6);
+  
+}
+
+.card:hover img {
+  transform: scale(1.09);
+}
+
+/* Hyper-Saturated Golden Sweep */
+.card::after,
+.gallery img::after {
+  content: "";
+  position: absolute;
+  top: -120%;
+  left: -120%;
+  width: 340%;
+  height: 340%;
+  background: linear-gradient(
+    45deg,
+    transparent 35%,
+    rgba(255,255,255,0.35), /* Hyper saturation */
+    transparent 65%
+  );
+  transform: translateX(-100%) rotate(45deg);
+  transition: transform 1.4s cubic-bezier(0.19,1,0.22,1);
+  pointer-events: none;
+}
+
+.card:hover::after,
+.gallery img:hover::after {
+  transform: translateX(100%) rotate(45deg);
+}
+
+/* Timeline */
+.timeline {
+  border-left: 4px solid var(--gold);
+  padding-left: 60px;
+}
+
+.timeline-item {
+  margin-bottom: 70px;
+}
+
+.timeline-item h3 {
+  color: var(--gold);
+  font-size: 1.6rem;
+  margin-bottom: 18px;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 50px 30px; /* Organic gap */
+}
+
+.gallery img {
+  height: 300px;
+  object-fit: cover;
+  border-radius: 28px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.7);
+  transition: all 1.1s cubic-bezier(0.16,1,0.3,1);
+  
+}
+
+/* Video */
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 50px 140px rgba(0,0,0,0.8);
+}
+
+iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Social Proof */
+.quote {
+  font-style: italic;
+  color: var(--gold-dim);
+  border-left: 4px solid var(--gold);
+  padding-left: 30px;
+  margin: 40px 0;
+}
+
+/* Back to Top */
+#back-to-top {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  background: var(--gold);
+  color: #000;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+  z-index: 9;
+  box-shadow: 0 10px 30px rgba(212,175,55,0.4);
+}
+
+#back-to-top.visible {
+  opacity: 1;
+}
+
+#back-to-top:hover {
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+  padding: 120px 20px;
+  background: var(--bg-dark);
+  text-align: center;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+footer span {
+  color: var(--gold);
+  font-weight: 800;
+}
+
+footer p {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+</style>
+</head>
+<body role="main" style="--mouse-x: 36.95829926410466%; --mouse-y: 55.069930069930074%;">
+
+<nav aria-label="Main navigation">
+  <a href="file:///C:/Users/pc/OneDrive/Desktop/al-jazari.html#life">Life</a>
+  <a href="file:///C:/Users/pc/OneDrive/Desktop/al-jazari.html#inventions">Inventions</a>
+  <a href="file:///C:/Users/pc/OneDrive/Desktop/al-jazari.html#manuscripts">Manuscripts</a>
+  <a href="file:///C:/Users/pc/OneDrive/Desktop/al-jazari.html#documentary">Documentary</a>
+  <a href="file:///C:/Users/pc/OneDrive/Desktop/al-jazari.html#legacy">Legacy</a>
+</nav>
+
+<header role="banner">
+  <div>
+    <h1>AL-JAZARI</h1>
+    <p>The greatest mechanical genius of the medieval world.<br>
+       Father of robotics, programmable automata, crankshaft, camshaft &amp; hydraulic automation.</p>
+    <a href="file:///C:/Users/pc/OneDrive/Desktop/al-jazari.html#life" class="cta">Explore the Machines</a>
+  </div>
+</header>
+
+<section id="life" aria-labelledby="life-title">
+  <h2 class="section-title" id="life-title">Life of a Legend</h2>
+  <div class="grid">
+    <div class="card visible">
+      <img src="./Al-Jazari — Father of Robotics &amp; Mechanical Engineering_files/2.png" alt="Detailed illustration of Al-Jazari&#39;s famous Elephant Clock from his original manuscript, showing mechanical figures and water mechanisms.">
+      <p>1136–1206 CE. Chief engineer of the Artuqid court in Upper Mesopotamia.<br>
+         Unlike theorists, he built, tested, and perfected real working machines — then documented them with extraordinary detail.</p>
+    </div>
+
+    <div class="card timeline visible">
+      <div class="timeline-item">
+        <h3>1136</h3>
+        <p>Born in Cizre (Jazirat ibn Umar), Artuqid lands</p>
+      </div>
+      <div class="timeline-item">
+        <h3>1206</h3>
+        <p>Completes "The Book of Knowledge of Ingenious Mechanical Devices"</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Legacy</h3>
+        <p>Direct influence on European Renaissance engineering • Crankshaft still powers modern world</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="inventions" aria-labelledby="inventions-title">
+  <h2 class="section-title" id="inventions-title">Iconic Inventions</h2>
+  <div class="grid">
+    <div class="card visible">
+      <img src="./Al-Jazari — Father of Robotics &amp; Mechanical Engineering_files/1.jpg" alt="Manuscript drawing of the Elephant Water Clock, featuring an elephant with mechanical birds, dragons, and human figures activated by water power.">
+      <h3 style="color:var(--gold)">Elephant Clock</h3>
+      <p>Water-powered astronomical clock with automata, moving figures, and programmable timing — one of the most complex mechanisms of its time.</p>
+    </div>
+
+    <div class="card visible">
+      <img src="./Al-Jazari — Father of Robotics &amp; Mechanical Engineering_files/2.png" alt="Illustration of the Peacock Fountain automaton, showing peacocks dispensing water and servant figures offering soap and towels in a hydraulic sequence.">
+      <h3 style="color:var(--gold)">Peacock Fountain</h3>
+      <p>Automated ritual ablution device — figures offer towel &amp; soap, peacocks pour water. Early humanoid robotics.</p>
+    </div>
+
+    <div class="card visible">
+      <img src="./Al-Jazari — Father of Robotics &amp; Mechanical Engineering_files/3.jpg" alt="Technical diagram of Al-Jazari&#39;s crankshaft mechanism, converting rotary motion to reciprocating motion, a foundational invention for modern engines.">
+      <h3 style="color:var(--gold)">Crankshaft (1206)</h3>
+      <p>First known crankshaft — converts rotary to reciprocating motion. Foundation of almost every modern engine.</p>
+    </div>
+  </div>
+</section>
+
+<section id="manuscripts" aria-labelledby="manuscripts-title">
+  <h2 class="section-title" id="manuscripts-title">Manuscript Masterpieces</h2>
+  <div class="gallery">
+    <img src="./Al-Jazari — Father of Robotics &amp; Mechanical Engineering_files/1.jpg" alt="High-resolution scan of Elephant Clock page from Al-Jazari&#39;s manuscript, highlighting intricate gears and figures.">
+    <img src="./Al-Jazari — Father of Robotics &amp; Mechanical Engineering_files/2.png" alt="Peacock Fountain diagram from the original book, detailing water flow and automaton movements.">
+    <img src="./Al-Jazari — Father of Robotics &amp; Mechanical Engineering_files/3.jpg" alt="Illustration of a water-raising pump device, showing chain of pots and animal-powered mechanism.">
+    <img src="./Al-Jazari — Father of Robotics &amp; Mechanical Engineering_files/1.jpg" alt="Another view of automata mechanisms from Al-Jazari&#39;s engineering treatise.">
+  </div>
+</section>
+
+<section id="documentary" aria-labelledby="documentary-title">
+  <h2 class="section-title" id="documentary-title">Living Reconstruction</h2>
+  <div class="grid" style="align-items: center;">
+    <div class="video-wrapper">
+     
+    </div>
+    <div class="card visible">
+      <p>Modern animation bringing the legendary Elephant Clock back to life — 800 years after its creation, still mesmerizing.</p>
+    </div>
+  </div>
+</section>
+
+<section id="social-proof" aria-labelledby="social-proof-title">
+  <h2 class="section-title" id="social-proof-title">Historical Acclaim</h2>
+  <div class="grid">
+    <div class="card">
+      <p class="quote">"Al-Jazari's machines anticipated modern robotics by centuries." — Historian of Science</p>
+      <p class="quote">"His crankshaft design influenced Leonardo da Vinci and powers today's engines." — Engineering Expert</p>
+    </div>
+  </div>
+</section>
+
+<section id="legacy" aria-labelledby="legacy-title">
+  <h2 class="section-title" id="legacy-title">Timeless Influence</h2>
+  <div class="card" style="max-width: 920px; margin: 0 auto;">
+    <p>Robotics • Automation • Mechanical computers • Crankshaft technology • Programmable machines —<br>
+       <strong>All carry the DNA of Al-Jazari’s genius.</strong></p>
+  </div>
+</section>
+
+<footer role="contentinfo">
+  A digital monument to the greatest engineer of the medieval world • 
+  <span>AL-JAZARI</span> • Knowledge &amp; Ingenuity Endure
+  <p>Eco-friendly design: Minimalist code for low energy consumption.</p>
+</footer>
+
+<a id="back-to-top" href="file:///C:/Users/pc/OneDrive/Desktop/al-jazari.html#" aria-label="Back to top" class="visible"><span>↑</span></a>
+
+<script>
+// Ultra-smooth mouse following glow
+let mouseX = 50, mouseY = 50;
+document.addEventListener('mousemove', e => {
+  mouseX = (e.clientX / window.innerWidth) * 100;
+  mouseY = (e.clientY / window.innerHeight) * 100;
+  
+  requestAnimationFrame(() => {
+    document.body.style.setProperty('--mouse-x', mouseX + '%');
+    document.body.style.setProperty('--mouse-y', mouseY + '%');
+  });
+});
+
+// Beautiful staggered reveal
+const cards = document.querySelectorAll('.card');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach((entry, idx) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, idx * 120);
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.2,
+  rootMargin: "0px 0px -15% 0px"
+});
+
+cards.forEach(card => observer.observe(card));
+
+// Back to Top Button
+const backToTop = document.getElementById('back-to-top');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 300) {
+    backToTop.classList.add('visible');
+  } else {
+    backToTop.classList.remove('visible');
+  }
+});
+
+backToTop.addEventListener('click', (e) => {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+
+
+</body></html>
